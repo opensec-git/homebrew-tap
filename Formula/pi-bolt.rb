@@ -7,9 +7,9 @@ class PiBolt < Formula
   homepage "https://pi-bolt.opensec.in"
   # macOS: Apple silicon's build. (Not in an on_arm block: an Intel Mac would then find no URL,
   # and fail with a less clear error than the requirement below.)
-  url "https://github.com/opensec-git/Pi-Bolt/releases/download/pi-bolt-v1.7.3/pi-bolt-darwin-arm64.tar.gz"
-  version "1.7.3"
-  sha256 "1bd45a51fc0dbbab12328415420335dff4d3269ef039002ae9f73acde24a924a"
+  url "https://github.com/opensec-git/Pi-Bolt/releases/download/pi-bolt-v1.7.4/pi-bolt-darwin-arm64.tar.gz"
+  version "1.7.4"
+  sha256 "2bd5c6aa8f9e1f27a55ffdca8122f2930f9065fa53f98fe95bd8ad1ef037ce4c"
   license "MIT"
 
   on_macos do
@@ -20,12 +20,12 @@ class PiBolt < Formula
   on_linux do
     on_intel do
       # The default x86-64 build, for CPUs with AVX2.
-      url "https://github.com/opensec-git/Pi-Bolt/releases/download/pi-bolt-v1.7.3/pi-bolt-linux-x64.tar.gz"
-      sha256 "ad0197d75916b2e26e8fa6a00951d3f36d4d821af33f714c37792b784ec69a65"
+      url "https://github.com/opensec-git/Pi-Bolt/releases/download/pi-bolt-v1.7.4/pi-bolt-linux-x64.tar.gz"
+      sha256 "06a56a45de6645c971028a42d523167cba6895598421b93e9791c640e5244aaf"
     end
     on_arm do
-      url "https://github.com/opensec-git/Pi-Bolt/releases/download/pi-bolt-v1.7.3/pi-bolt-linux-arm64.tar.gz"
-      sha256 "6a04dad426fa96d30d4c9670ee979b6353d217ce38ce5d0901a1c43768105925"
+      url "https://github.com/opensec-git/Pi-Bolt/releases/download/pi-bolt-v1.7.4/pi-bolt-linux-arm64.tar.gz"
+      sha256 "62629ea1bb91432ca32d585cfb9cfee56a12657ce0eb7bfe6e277f37c3ec7d4f"
     end
   end
 
